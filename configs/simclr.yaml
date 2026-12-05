@@ -1,0 +1,13 @@
+extends: base.yaml
+experiment: simclr
+run_name: simclr
+data:
+  batch_size: 32
+  crop_scale: [0.5, 1.0]
+training:
+  epochs: 50
+  learning_rate: 0.0003
+simclr:
+  projection_dim: 128
+  hidden_dim: 2048
+  temperature: 0.2

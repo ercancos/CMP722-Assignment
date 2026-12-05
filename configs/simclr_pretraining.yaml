@@ -1,0 +1,3 @@
+# The schedule spans 100 epochs. A runtime stop at epoch 50 preserves this horizon.
+extends: full_simclr_s42.yaml
+run_name: simclr_pretraining

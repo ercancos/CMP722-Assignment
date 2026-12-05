@@ -1,0 +1,39 @@
+# Python and virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDEs and OS artifacts
+.idea/
+.vscode/
+.ipynb_checkpoints/
+Thumbs.db
+.DS_Store
+
+# Datasets, checkpoints, and experiment outputs
+/data/
+/checkpoints/
+/outputs/
+*.pt
+*.pth
+*.ckpt
+*.log
+events.out.tfevents.*
+
+# Local environment, credentials, and temporary files
+.env
+.env.*
+!.env.example
+credentials.json
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+*.tmp
+*.part

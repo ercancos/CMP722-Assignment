@@ -1,0 +1,8 @@
+# Full-data SimCLR pretraining configuration.
+extends: revised_simclr.yaml
+seed: 42
+run_name: simclr_full_s42
+data:
+  subset_size: null
+training:
+  epochs: 100

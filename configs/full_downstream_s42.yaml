@@ -1,0 +1,8 @@
+# Full-data downstream classification configuration.
+extends: revised_downstream.yaml
+seed: 42
+run_name: null
+data:
+  subset_size: null
+training:
+  epochs: 30

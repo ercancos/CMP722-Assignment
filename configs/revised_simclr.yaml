@@ -1,0 +1,9 @@
+# SimCLR pretraining views and final-budget encoder export.
+extends: simclr.yaml
+protocol_version: 2
+run_name: null
+data:
+  batch_size: 16
+  num_workers: 2
+simclr:
+  encoder_export: final

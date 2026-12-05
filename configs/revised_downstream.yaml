@@ -1,0 +1,16 @@
+# Whole-image downstream preprocessing and mAP checkpoint selection.
+extends: base.yaml
+protocol_version: 2
+run_name: null
+data:
+  batch_size: 16
+  num_workers: 2
+  preprocessing:
+    policy: whole_image
+    antialias: true
+    interpolation: bilinear
+    horizontal_flip_probability: 0.5
+    mean: [0.485, 0.456, 0.406]
+    std: [0.229, 0.224, 0.225]
+training:
+  selection_metric: map

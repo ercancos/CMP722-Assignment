@@ -1,0 +1,2 @@
+# Matched 30-epoch configuration for all three supervised classifiers.
+extends: full_downstream_s42.yaml
